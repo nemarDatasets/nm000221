@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Alphawaves dataset",
-  "description": "Resting-state EEG recordings from 19 healthy participants who alternated between eyes-closed and eyes-open conditions in 10-second trials. Data were acquired with a 16-channel g.tec g.USBamp system at 512 Hz to study posterior alpha-band (8-12 Hz) modulation. The dataset is distributed in BIDS format via MOABB and originates from the GIPSA-lab Alpha Waves dataset.",
-  "methods_description": "EEG was recorded from 16 wet electrodes (standard 10-10 positions) with a g.tec g.USBamp amplifier at 512 Hz, referenced to the right earlobe, using OpenViBE software with no online digital filter. Subjects alternated between eyes-closed and eyes-open conditions in 10-second trials, with one session per subject.",
+  "description": "A resting-state EEG dataset from 19 healthy participants who alternated between eyes-closed and eyes-open conditions in 10-second trials. Signals were recorded from 16 wet electrodes at 512 Hz with a g.tec g.USBamp amplifier. The dataset is suited to studying posterior alpha-wave (8-12 Hz) modulation and to benchmarking brain-computer interface methods.",
+  "methods_description": "EEG was recorded with a g.tec g.USBamp amplifier and OpenViBE software at 512 Hz from 16 wet electrodes placed according to the 10-10 system, referenced to the right earlobe. Participants alternated between eyes-closed and eyes-open conditions in 10-second trials. No online digital filter was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,13 +36,16 @@
       "term": "alpha waves"
     },
     {
-      "term": "eyes closed"
-    },
-    {
       "term": "eyes open"
     },
     {
-      "term": "brain-computer interface"
+      "term": "eyes closed"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -83,16 +86,18 @@
     "eeg"
   ],
   "sizes": [
-    "178 MB (39 files)"
+    "286 MB (77 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "97557071d9bd7165aa81073b615c18c6a56050a948e919ecfa7b2aae442b7be2"
+  "source_hash": "80bc1f852837cd778689f03468aa6c6f71ff232fbb2266f838905ac2899eddbd"
 }
